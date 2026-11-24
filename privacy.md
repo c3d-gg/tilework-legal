@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy Policy for Tilework
 
 **Effective date:** 17 November 2026
-**Last updated:** 18 November 2026
+**Last updated:** 23 November 2026
 
 Tilework ("the app", "we", "us") is a Discord Activity of daily puzzles, made and
 operated by c³d. This policy explains what the app stores, why, who sees it, how long
@@ -47,10 +47,14 @@ it is kept, and how you can get a copy of it or have it deleted.
 | Your Tilework preferences: games you pinned, and whether you show your times on the Everyone leaderboard | To show the hub and leaderboards the way you set them. |
 | Feedback you send (from the Feedback button or `/feedback`): its type, your message, the game and server it came from, and the app version | To read it and fix or improve Tilework. A copy is posted to a private Discord channel that only the operator can see, so it is read quickly. |
 
-When you sign in, Tilework asks Discord for three permissions: `identify` (who you
-are), `guilds` (which servers you are in) and `guilds.members.read` (your roles in a
-server). The last two are only used to check whether you can manage Tilework's
+When you sign in, Tilework asks Discord for four permissions: `identify` (who you
+are), `guilds` (which servers you are in), `guilds.members.read` (your roles in a
+server) and `rpc.activities.write` (your activity status). `guilds` and
+`guilds.members.read` are only used to check whether you can manage Tilework's
 settings in a server. We do not store your server list or your roles.
+`rpc.activities.write` lets Tilework set your Discord activity status while it is open,
+for example "Playing Tilework · Sudoku · Expert daily". It can only write that status,
+not read anyone's. If you decline it, Tilework works the same without the status.
 
 ---
 
@@ -62,8 +66,9 @@ settings in a server. We do not store your server list or your roles.
   paid features.
 - Your IP address. Sign-in is rate limited by IP address in memory only; it is never
   written to our database.
-- Voice data, presence or activity status, or server member lists. The app uses no
-  privileged Gateway Intents.
+- Voice data, presence, or server member lists. The app uses no privileged Gateway
+  Intents. It sets your own activity status while you play (see above) but never reads
+  or stores anyone's.
 
 ---
 
@@ -79,6 +84,12 @@ Tilework is a social game, so some of what we store is shown to others:
 - **Result posts** in a channel show the names, times and hints of people who finished
   that day's puzzles there.
 - **Server managers** can see that server's settings and who last changed them.
+- **Your activity status**, while Tilework is open, shows which puzzle you're on to
+  whoever can see your status under your Discord privacy settings.
+- **When you share a result** (Post to channel, or Challenge a friend), you choose where
+  it goes in Discord's share window. Tilework uploads your result image to Discord for
+  it, using your Discord sign-in for that one request without storing it. Someone who
+  opens your challenge link sees your name as the person who sent it.
 
 Result images never show the answers to a daily puzzle, only progress and times.
 
