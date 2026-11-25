@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy Policy for Tilework
 
 **Effective date:** 17 November 2026
-**Last updated:** 23 November 2026
+**Last updated:** 25 November 2026
 
 Tilework ("the app", "we", "us") is a Discord Activity of daily puzzles, made and
 operated by c³d. This policy explains what the app stores, why, who sees it, how long
@@ -20,7 +20,7 @@ it is kept, and how you can get a copy of it or have it deleted.
 
 - When you open Tilework, Discord tells us **who you are** (your user ID, username,
   display name and avatar). We store that, your **puzzle plays** (progress, times,
-  hints, mistakes) and the **rewards** you earn.
+  hints, mistakes), the **rewards** you earn and what you **buy with them** in the shop.
 - Your **name, avatar, badges, times and hints are shown to other players** in the servers and
   channels where you play: on that server's leaderboard, to people in the same voice
   channel, and in result posts. That is how the game works. The leaderboard across all
@@ -40,6 +40,7 @@ it is kept, and how you can get a copy of it or have it deleted.
 | Puzzle plays: which puzzle, your progress on the board, start and finish times, time taken, the score or level reached (in games ranked by score), hints used, mistakes and time penalties | To save your game, time it on our clock, check your answer, and rank daily puzzles. |
 | The server and channel you played in | To show results to that channel, run that server's leaderboard, and pay that server's currency if it has one. |
 | Rewards: Sparks and any server currency you earn, as a list of entries | To show your balances and apply the earning limits. |
+| Shop purchases: what you bought with Sparks and when, the price paid (recorded as a reward entry taking the Sparks away), the board theme you have on, and for each streak freeze whether it has been used and on which day | To give you what you bought, keep your streak going on a day a freeze covers, and show your board theme. |
 | An encrypted copy of the Discord access token you grant when signing in | To check, without our bot being in your server, whether you may change that server's Tilework settings. It is sealed with a key only the server holds and expires when Discord's token does. |
 | Server settings, set by a server's managers (games on or off, hint limit, results channel, manager role, the server's own currency and its rules), and who last changed them | To run Tilework the way each server chose. |
 | The ID of the daily results message the app posts in a channel | To update that one message during the day instead of posting a new one. |
@@ -80,7 +81,8 @@ Tilework is a social game, so some of what we store is shown to others:
   server where you played. The **Everyone** leaderboard, across all servers, only shows
   you if you turn it on (it starts off, and you can turn it off again at any time).
 - **People in the same voice channel** can see that you have a puzzle open and how far
-  along you are, and once they have finished the same daily they can watch your board.
+  along you are, and once they have finished the same daily they can watch your board,
+  shown in your board theme if you have one on.
 - **Result posts** in a channel show the names, times and hints of people who finished
   that day's puzzles there.
 - **Server managers** can see that server's settings and who last changed them.
@@ -112,7 +114,7 @@ We may also disclose data where the law requires it.
 
 | Data | Retention |
 |---|---|
-| Your profile, plays, rewards and badges | While Tilework operates, so your history, streaks, badges and leaderboard entries keep working. Badges are permanent and never reset by a season. Deleted on request (section 8). |
+| Your profile, plays, rewards, purchases and badges | While Tilework operates, so your history, streaks, badges, items and leaderboard entries keep working. Badges are permanent and never reset by a season. Deleted on request (section 8). |
 | Encrypted Discord access token | Until it expires, and replaced each time you sign in. |
 | Server settings | While the server uses Tilework, or until its managers ask us to remove them. |
 | Feedback | Up to 2 years, so we can follow problems and ideas over time. Deleted on request. |
@@ -122,7 +124,7 @@ We may also disclose data where the law requires it.
 and leaderboards start fresh. The alpha's records are kept, not shown, so alpha badges
 stay accurate and we can tune the game; they are covered by this policy and can be
 deleted on request like everything else. Alpha badges are awarded as you play, and kept
-after launch.
+after launch, and so is everything you buy in the shop.
 
 Statistics we keep beyond these periods are aggregated and contain no user IDs.
 
@@ -147,13 +149,13 @@ We respond within 30 days. Repeated or excessive requests may be refused or rate
 limited. If you are in the EU or UK, you can also complain to your local data
 protection authority.
 
-**What deletion removes:** your profile, your plays, your rewards, your feedback and
-your stored access token. You disappear from all leaderboards. Results already posted in Discord
+**What deletion removes:** your profile, your plays, your rewards, your purchases, your
+feedback and your stored access token. You disappear from all leaderboards. Results already posted in Discord
 channels are messages stored by Discord; the app edits them during the day they were
 posted but does not keep them afterwards.
 
-**What a copy contains:** your profile, your plays, your reward entries and your
-feedback, as a JSON file.
+**What a copy contains:** your profile, your plays, your reward entries, your purchases
+and your feedback, as a JSON file.
 
 ---
 

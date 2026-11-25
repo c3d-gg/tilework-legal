@@ -6,7 +6,7 @@ permalink: /terms/
 # Terms of Service for Tilework
 
 **Effective date:** 17 November 2026
-**Last updated:** 18 November 2026
+**Last updated:** 25 November 2026
 
 These Terms of Service ("Terms") govern your use of Tilework ("the app"), a Discord
 Activity of daily puzzles made and operated by c³d ("we", "us"). By opening the app,
@@ -21,17 +21,17 @@ agree, do not use the app.
 
 Tilework offers daily puzzles that are the same for everyone, ranked on leaderboards,
 and anytime puzzles you can play as often as you like. Solving puzzles earns Sparks,
-and a server can set up its own currency with its own rules. Results can be posted to
-the channel you played in.
+which you can spend in the shop, and a server can set up its own currency with its own
+rules. Results can be posted to the channel you played in.
 
 ---
 
 ## 2. Alpha
 
 Tilework is in **alpha**. Things will change, break and be fixed. At full launch,
-balances, streaks and leaderboards will start fresh. Badges earned during the alpha
-(Alpha tester, Founding player, and Alpha community for servers) are awarded as you
-play and kept for good; like the currencies, they are for fun and have no value outside
+balances, streaks and leaderboards will start fresh; items bought in the shop are kept.
+Badges earned during the alpha (Alpha tester, Founding player, and Alpha community for
+servers) are awarded as you play and kept for good; like the currencies, they are for fun and have no value outside
 Tilework. We may also reset or adjust data during the alpha to fix problems, and may
 remove a badge earned by cheating or abuse.
 
@@ -48,8 +48,8 @@ addition to Discord's.
 
 ## 4. Cost
 
-Tilework is free. There are no paid features, subscriptions or purchases, and we
-process no payments.
+Tilework is free. There are no paid features, subscriptions or purchases with money, and
+we process no payments. Sparks cannot be bought; they are only earned by playing.
 
 ---
 
@@ -60,6 +60,25 @@ value, cannot be bought, sold, transferred or exchanged for anything outside Til
 and give you no ownership of anything. We may change how they are earned or spent,
 limit them, or reset them (including at the end of the alpha and when we correct
 mistakes or abuse).
+
+### The shop
+
+You can spend Sparks in the shop on cosmetic items, such as board themes, and on streak
+freezes.
+
+- **Every purchase is final.** The price is shown, and you confirm it, before you buy;
+  every theme can be previewed first. There are no refunds or exchanges. If a purchase
+  goes wrong because of a bug, tell us and we will put it right.
+- **What you get is the use of the item inside Tilework**, for as long as Tilework
+  operates, including after the alpha. Items have no value outside Tilework, cannot be
+  transferred, and give you no ownership of anything.
+- **Items can change.** We may adjust how an item looks or works, and retire items from
+  sale (some, like holiday themes, are only sold for a while). Items you already have
+  stay yours.
+- **Streak freezes** are used automatically on a day you miss, if they can keep your
+  streak going, and are gone once used. You can hold a limited number at a time.
+- **Prices and discounts** (such as the Founding player discount) may change.
+- We may remove items obtained through bugs, cheating or abuse.
 
 A server's managers choose its currency's name, emoji and rules, and any rewards they
 offer for it. Those rewards are **between you and that server**; we do not provide,
