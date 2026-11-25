@@ -40,7 +40,7 @@ it is kept, and how you can get a copy of it or have it deleted.
 | Puzzle plays: which puzzle, your progress on the board, start and finish times, time taken, the score or level reached (in games ranked by score), hints used, mistakes and time penalties | To save your game, time it on our clock, check your answer, and rank daily puzzles. |
 | The server and channel you played in | To show results to that channel, run that server's leaderboard, and pay that server's currency if it has one. |
 | Rewards: Sparks and any server currency you earn, as a list of entries | To show your balances and apply the earning limits. |
-| Shop purchases: what you bought with Sparks and when, the price paid (recorded as a reward entry taking the Sparks away), the board theme you have on, and for each streak freeze whether it has been used and on which day | To give you what you bought, keep your streak going on a day a freeze covers, and show your board theme. |
+| Shop purchases: what you bought with Sparks and when, the price paid (recorded as a reward entry taking the Sparks away), the board theme and card frame you have on, and for each streak freeze whether it has been used and on which day | To give you what you bought, keep your streak going on a day a freeze covers, and show your board theme and card frame. |
 | An encrypted copy of the Discord access token you grant when signing in | To check, without our bot being in your server, whether you may change that server's Tilework settings. It is sealed with a key only the server holds and expires when Discord's token does. |
 | Server settings, set by a server's managers (games on or off, hint limit, results channel, manager role, the server's own currency and its rules), and who last changed them | To run Tilework the way each server chose. |
 | The ID of the daily results message the app posts in a channel | To update that one message during the day instead of posting a new one. |
@@ -89,8 +89,9 @@ Tilework is a social game, so some of what we store is shown to others:
 - **Your activity status**, while Tilework is open, shows which puzzle you're on to
   whoever can see your status under your Discord privacy settings.
 - **When you share a result** (Post to channel, or Challenge a friend), you choose where
-  it goes in Discord's share window. Tilework uploads your result image to Discord for
-  it, using your Discord sign-in for that one request without storing it. Someone who
+  it goes in Discord's share window. Tilework uploads your result image, in your card
+  frame if you have one on, to Discord for it, using your Discord sign-in for that one
+  request without storing it. Someone who
   opens your challenge link sees your name as the person who sent it.
 
 Result images never show the answers to a daily puzzle, only progress and times.

@@ -63,12 +63,12 @@ mistakes or abuse).
 
 ### The shop
 
-You can spend Sparks in the shop on cosmetic items, such as board themes, and on streak
-freezes.
+You can spend Sparks in the shop on cosmetic items, such as board themes and card
+frames, and on streak freezes.
 
 - **Every purchase is final.** The price is shown, and you confirm it, before you buy;
-  every theme can be previewed first. There are no refunds or exchanges. If a purchase
-  goes wrong because of a bug, tell us and we will put it right.
+  every theme and frame can be previewed first. There are no refunds or exchanges. If a
+  purchase goes wrong because of a bug, tell us and we will put it right.
 - **What you get is the use of the item inside Tilework**, for as long as Tilework
   operates, including after the alpha. Items have no value outside Tilework, cannot be
   transferred, and give you no ownership of anything.
