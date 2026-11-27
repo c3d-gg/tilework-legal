@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy Policy for Tilework
 
 **Effective date:** 17 November 2026
-**Last updated:** 25 November 2026
+**Last updated:** 27 November 2026
 
 Tilework ("the app", "we", "us") is a Discord Activity of daily puzzles, made and
 operated by c³d. This policy explains what the app stores, why, who sees it, how long
@@ -25,6 +25,9 @@ it is kept, and how you can get a copy of it or have it deleted.
   channels where you play: on that server's leaderboard, to people in the same voice
   channel, and in result posts. That is how the game works. The leaderboard across all
   servers only shows you if you choose to be on it.
+- If a server's managers choose to **compete in Server vs server**, other servers can see
+  that server's weekly scores and how many members played, under its name or a stand-in.
+  **Your own name is never shown** on those boards.
 - We **do not read or store your messages**, and we do not ask for your email address.
 - We **do not sell your data**, use it for advertising, or use it to train machine
   learning or AI models.
@@ -42,17 +45,20 @@ it is kept, and how you can get a copy of it or have it deleted.
 | Rewards: Sparks and any server currency you earn, as a list of entries | To show your balances and apply the earning limits. |
 | Shop purchases: what you bought with Sparks and when, the price paid (recorded as a reward entry taking the Sparks away), the board theme and card frame you have on, and for each streak freeze whether it has been used and on which day | To give you what you bought, keep your streak going on a day a freeze covers, and show your board theme and card frame. |
 | An encrypted copy of the Discord access token you grant when signing in | To check, without our bot being in your server, whether you may change that server's Tilework settings. It is sealed with a key only the server holds and expires when Discord's token does. |
-| Server settings, set by a server's managers (games on or off, hint limit, results channel, manager role, the server's own currency and its rules), and who last changed them | To run Tilework the way each server chose. |
+| Server settings, set by a server's managers (games on or off, hint limit, results channel, manager role, the server's own currency and its rules, whether it competes in Server vs server and under which name), and who last changed them | To run Tilework the way each server chose. |
+| For a server that competes in Server vs server: its name and icon, read from Discord when a manager turns it on and refreshed when a manager opens Tilework | To show the server on the server boards (only to its own members if it competes anonymously). |
+| Each finished week's server standings: for each competing server, its place, score, how many members solved a daily there, and the name it was shown under | To keep the history of past weeks, such as a server's result last week. Worked out from plays; no player names or IDs. |
 | The ID of the daily results message the app posts in a channel | To update that one message during the day instead of posting a new one. |
 | Badges: which badges you and the servers you play in have earned (such as Alpha tester), and when | To show them by your name on leaderboards, live play and result cards, and in a server's hub. They are worked out from your plays. |
-| Your Tilework preferences: games you pinned, and whether you show your times on the Everyone leaderboard | To show the hub and leaderboards the way you set them. |
+| Your Tilework preferences: games you pinned, whether you show your times on the Everyone leaderboard, and which announcements you have dismissed | To show the hub and leaderboards the way you set them. |
 | Feedback you send (from the Feedback button or `/feedback`): its type, your message, the game and server it came from, and the app version | To read it and fix or improve Tilework. A copy is posted to a private Discord channel that only the operator can see, so it is read quickly. |
 
 When you sign in, Tilework asks Discord for four permissions: `identify` (who you
 are), `guilds` (which servers you are in), `guilds.members.read` (your roles in a
 server) and `rpc.activities.write` (your activity status). `guilds` and
 `guilds.members.read` are only used to check whether you can manage Tilework's
-settings in a server. We do not store your server list or your roles.
+settings in a server, and, when a manager turns on Server vs server, to read that one
+server's name and icon. We do not store your server list or your roles.
 `rpc.activities.write` lets Tilework set your Discord activity status while it is open,
 for example "Playing Tilework · Sudoku · Expert daily". It can only write that status,
 not read anyone's. If you decline it, Tilework works the same without the status.
@@ -85,6 +91,11 @@ Tilework is a social game, so some of what we store is shown to others:
   shown in your board theme if you have one on.
 - **Result posts** in a channel show the names, times and hints of people who finished
   that day's puzzles there.
+- **Server vs server boards**, if your server's managers turn it on, show other
+  servers your server's name and icon (or a stand-in like "Server #4F2A", if they chose
+  to compete anonymously), how many members solved a daily there that week, and its
+  scores. Your plays count toward those scores, but your name, avatar and times are not
+  shown. In a very small server, the numbers can reflect what one or two people played.
 - **Server managers** can see that server's settings and who last changed them.
 - **Your activity status**, while Tilework is open, shows which puzzle you're on to
   whoever can see your status under your Discord privacy settings.
@@ -118,6 +129,7 @@ We may also disclose data where the law requires it.
 | Your profile, plays, rewards, purchases and badges | While Tilework operates, so your history, streaks, badges, items and leaderboard entries keep working. Badges are permanent and never reset by a season. Deleted on request (section 8). |
 | Encrypted Discord access token | Until it expires, and replaced each time you sign in. |
 | Server settings | While the server uses Tilework, or until its managers ask us to remove them. |
+| Weekly server standings | While Tilework operates, as the history of past weeks. Removed on a server manager's request. |
 | Feedback | Up to 2 years, so we can follow problems and ideas over time. Deleted on request. |
 | Application logs | Short-lived; they rotate with the hosting provider. |
 
