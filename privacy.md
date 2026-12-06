@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy Policy for Tilework
 
 **Effective date:** 17 November 2026
-**Last updated:** 27 November 2026
+**Last updated:** 6 December 2026
 
 Tilework ("the app", "we", "us") is a Discord Activity of daily puzzles, made and
 operated by c³d. This policy explains what the app stores, why, who sees it, how long
@@ -24,10 +24,11 @@ it is kept, and how you can get a copy of it or have it deleted.
 - Your **name, avatar, badges, times and hints are shown to other players** in the servers and
   channels where you play: on that server's leaderboard, to people in the same voice
   channel, and in result posts. That is how the game works. The leaderboard across all
-  servers only shows you if you choose to be on it.
+  servers only shows you if you choose to be on it, and there other servers see a
+  **made-up name** for you (like "Brisk Otter 12"), never your Discord name or avatar.
 - If a server's managers choose to **compete in Server vs server**, other servers can see
-  that server's weekly scores and how many members played, under its name or a stand-in.
-  **Your own name is never shown** on those boards.
+  that server's weekly scores and how many members played, under a stand-in name (like
+  "Server #4F2A"), never its real name or icon. **Your own name is never shown** on those boards.
 - We **do not read or store your messages**, and we do not ask for your email address.
 - We **do not sell your data**, use it for advertising, or use it to train machine
   learning or AI models.
@@ -45,8 +46,8 @@ it is kept, and how you can get a copy of it or have it deleted.
 | Rewards: Sparks and any server currency you earn, as a list of entries | To show your balances and apply the earning limits. |
 | Shop purchases: what you bought with Sparks and when, the price paid (recorded as a reward entry taking the Sparks away), the board theme and card frame you have on, and for each streak freeze whether it has been used and on which day | To give you what you bought, keep your streak going on a day a freeze covers, and show your board theme and card frame. |
 | An encrypted copy of the Discord access token you grant when signing in | To check, without our bot being in your server, whether you may change that server's Tilework settings. It is sealed with a key only the server holds and expires when Discord's token does. |
-| Server settings, set by a server's managers (games on or off, hint limit, results channel, manager role, the server's own currency and its rules, whether it competes in Server vs server and under which name), and who last changed them | To run Tilework the way each server chose. |
-| For a server that competes in Server vs server: its name and icon, read from Discord when a manager turns it on and refreshed when a manager opens Tilework | To show the server on the server boards (only to its own members if it competes anonymously). |
+| Server settings, set by a server's managers (games on or off, hint limit, results channel, manager role, the server's own currency and its rules, whether it competes in Server vs server), and who last changed them | To run Tilework the way each server chose. |
+| For a server that competes in Server vs server: its name and icon, read from Discord when a manager turns it on and refreshed when a manager opens Tilework | To show the server's real name to its own members on the server boards. Other servers only ever see its stand-in. |
 | Each finished week's server standings: for each competing server, its place, score, how many members solved a daily there, and the name it was shown under | To keep the history of past weeks, such as a server's result last week. Worked out from plays; no player names or IDs. |
 | The ID of the daily results message the app posts in a channel | To update that one message during the day instead of posting a new one. |
 | Badges: which badges you and the servers you play in have earned (such as Alpha tester), and when | To show them by your name on leaderboards, live play and result cards, and in a server's hub. They are worked out from your plays. |
@@ -85,16 +86,18 @@ Tilework is a social game, so some of what we store is shown to others:
 
 - **Server leaderboards** show your name, avatar, time and hints to people in the
   server where you played. The **Everyone** leaderboard, across all servers, only shows
-  you if you turn it on (it starts off, and you can turn it off again at any time).
+  you if you turn it on (it starts off, and you can turn it off again at any time). On it,
+  players in other servers see your time and hints under a made-up name worked out from
+  your user ID, without your avatar or ID; people in a server where you've played see your
+  name, as they do on that server's board.
 - **People in the same voice channel** can see that you have a puzzle open and how far
   along you are, and once they have finished the same daily they can watch your board,
   shown in your board theme if you have one on.
 - **Result posts** in a channel show the names, times and hints of people who finished
   that day's puzzles there.
 - **Server vs server boards**, if your server's managers turn it on, show other
-  servers your server's name and icon (or a stand-in like "Server #4F2A", if they chose
-  to compete anonymously), how many members solved a daily there that week, and its
-  scores. Your plays count toward those scores, but your name, avatar and times are not
+  servers a stand-in for your server (like "Server #4F2A"), never its name or icon, how
+  many members solved a daily there that week, and its scores. Your plays count toward those scores, but your name, avatar and times are not
   shown. In a very small server, the numbers can reflect what one or two people played.
 - **Server managers** can see that server's settings and who last changed them.
 - **Your activity status**, while Tilework is open, shows which puzzle you're on to

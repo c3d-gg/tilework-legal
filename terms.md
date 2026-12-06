@@ -6,7 +6,7 @@ permalink: /terms/
 # Terms of Service for Tilework
 
 **Effective date:** 17 November 2026
-**Last updated:** 27 November 2026
+**Last updated:** 6 December 2026
 
 These Terms of Service ("Terms") govern your use of Tilework ("the app"), a Discord
 Activity of daily puzzles made and operated by c³d ("we", "us"). By opening the app,
@@ -112,11 +112,9 @@ Server managers decide whether Tilework is used in their server and how it is se
 about how a server runs Tilework go to that server's managers. Managers are responsible
 for the settings they choose and must have permission to manage the server.
 
-**Server vs server.** A server only competes if its managers turn it on, under its own
-name or anonymously, and they can turn it off at any time. Managers are responsible for a
-name shown on the boards. We may show any server anonymously, or remove it from the
-boards, at our discretion, for example for a name that shouldn't be shown publicly or
-for breaking section 6. Standings are worked out from daily puzzles played in each server
+**Server vs server.** A server only competes if its managers turn it on, and they can
+turn it off at any time. Other servers see it under a stand-in name, never its own. We may
+remove any server from the boards at our discretion, for example for breaking section 6. Standings are worked out from daily puzzles played in each server
 and may be corrected if we find a mistake or unfair play.
 
 ---
@@ -125,7 +123,8 @@ and may be corrected if we find a mistake or unfair play.
 
 How we handle personal data is set out in the [Privacy Policy](/tilework-legal/privacy/),
 which is part of these Terms. In short: we store your Discord identity, your plays and
-your rewards; your name, avatar and times are shown to other players; and we do not
+your rewards; your name, avatar and times are shown to other players in servers where you
+play (other servers see a made-up name); and we do not
 read your messages or sell your data. You can ask for a copy or deletion at any time
 by writing to **me@noita.dev**.
 
