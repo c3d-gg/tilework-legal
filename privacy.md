@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy Policy for Tilework
 
 **Effective date:** 17 November 2026
-**Last updated:** 6 December 2026
+**Last updated:** 17 December 2026
 
 Tilework ("the app", "we", "us") is a Discord Activity of daily puzzles, made and
 operated by c³d. This policy explains what the app stores, why, who sees it, how long
@@ -42,6 +42,8 @@ it is kept, and how you can get a copy of it or have it deleted.
 |---|---|
 | Discord user ID, username, display name and avatar | To know who is playing, and to show your name on leaderboards and results. Refreshed each time you open the app. |
 | Puzzle plays: which puzzle, your progress on the board, start and finish times, time taken, the score or level reached (in games ranked by score), hints used, mistakes and time penalties | To save your game, time it on our clock, check your answer, and rank daily puzzles. |
+| Co-op plays (games a group plays on one board): who was in the group and in what order, the shared board, its time, hints and penalties, and the team it played as | To let the group play together, pay each member, and rank groups on the co-op boards. |
+| Teams: a team's name and server, who started it, who is on it and who added them, when people joined and left, and if it was disbanded, when and by whom | To show your team and its times in that server, and so its members and the server's managers can look after it. |
 | The server and channel you played in | To show results to that channel, run that server's leaderboard, and pay that server's currency if it has one. |
 | Rewards: Sparks and any server currency you earn, as a list of entries | To show your balances and apply the earning limits. |
 | Shop purchases: what you bought with Sparks and when, the price paid (recorded as a reward entry taking the Sparks away), the board theme and card frame you have on, and for each streak freeze whether it has been used and on which day | To give you what you bought, keep your streak going on a day a freeze covers, and show your board theme and card frame. |
@@ -93,6 +95,12 @@ Tilework is a social game, so some of what we store is shown to others:
 - **People in the same voice channel** can see that you have a puzzle open and how far
   along you are, and once they have finished the same daily they can watch your board,
   shown in your board theme if you have one on.
+- **Playing together:** the people in your group see your name and avatar and the
+  board you share. While Tilework is open, people with it open in the same channel can
+  see that you're there (so they can invite you to a group or a team); this is kept in
+  memory only. A team's name and members are shown only to people in that server. On the
+  co-op leaderboards a group shows under its team name in its own server, otherwise under
+  its members' names (made-up names on the Everyone board, as for solo times).
 - **Result posts** in a channel show the names, times and hints of people who finished
   that day's puzzles there.
 - **Server vs server boards**, if your server's managers turn it on, show other
@@ -131,6 +139,7 @@ We may also disclose data where the law requires it.
 |---|---|
 | Your profile, plays, rewards, purchases and badges | While Tilework operates, so your history, streaks, badges, items and leaderboard entries keep working. Badges are permanent and never reset by a season. Deleted on request (section 8). |
 | Encrypted Discord access token | Until it expires, and replaced each time you sign in. |
+| Teams | While Tilework operates, so a team's past times keep their name. A disbanded team's name is no longer shown. Deleted on request, by a member or the server's managers. |
 | Server settings | While the server uses Tilework, or until its managers ask us to remove them. |
 | Weekly server standings | While Tilework operates, as the history of past weeks. Removed on a server manager's request. |
 | Feedback | Up to 2 years, so we can follow problems and ideas over time. Deleted on request. |

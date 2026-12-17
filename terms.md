@@ -6,7 +6,7 @@ permalink: /terms/
 # Terms of Service for Tilework
 
 **Effective date:** 17 November 2026
-**Last updated:** 6 December 2026
+**Last updated:** 17 December 2026
 
 These Terms of Service ("Terms") govern your use of Tilework ("the app"), a Discord
 Activity of daily puzzles made and operated by c³d ("we", "us"). By opening the app,
@@ -98,7 +98,7 @@ Leaderboards only mean something if they are fair. You agree not to:
 - Abuse, spam, overload or try to disrupt the app or the infrastructure it runs on.
 - Try to gain unauthorised access to the app, its database, its host or any data it
   holds.
-- Use names, avatars or server currency names that break Discord's rules.
+- Use names, avatars, server currency names or team names that break Discord's rules.
 
 We may remove results, reset balances, or restrict or block access for anyone who
 breaks these Terms.
@@ -111,6 +111,10 @@ Server managers decide whether Tilework is used in their server and how it is se
 (which games are on, hint limits, result posts, the server's own currency). Questions
 about how a server runs Tilework go to that server's managers. Managers are responsible
 for the settings they choose and must have permission to manage the server.
+
+**Teams.** Anyone can start a team in a server and add people who are playing there with
+them. A server's managers can rename or disband any team in it, and we may do the same,
+for example for a name that breaks section 6.
 
 **Server vs server.** A server only competes if its managers turn it on, and they can
 turn it off at any time. Other servers see it under a stand-in name, never its own. We may
