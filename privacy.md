@@ -43,7 +43,7 @@ it is kept, and how you can get a copy of it or have it deleted.
 | Discord user ID, username, display name and avatar | To know who is playing, and to show your name on leaderboards and results. Refreshed each time you open the app. |
 | Puzzle plays: which puzzle, your progress on the board, start and finish times, time taken, the score or level reached (in games ranked by score), hints used, mistakes and time penalties | To save your game, time it on our clock, check your answer, and rank daily puzzles. |
 | Co-op plays (games a group plays on one board): who was in the group and in what order, the shared board, its time, hints and penalties, and the team it played as | To let the group play together, pay each member, and rank groups on the co-op boards. |
-| Replays: each change you made to the board during a puzzle and when you made it (for a co-op board, which member made it), and where you used a hint | To let you (and, for a co-op board, your group) watch a sped-up replay of the solve. |
+| Replays: each change you made to the board during a puzzle and when you made it (for a co-op board, which member made it), and where you used a hint; which replays you've chosen to keep, and when | To let you (and, for a co-op board, your group) watch a sped-up replay of the solve. |
 | Teams: a team's name and server, who started it, who is on it and who added them, when people joined and left, and if it was disbanded, when and by whom | To show your team and its times in that server, and so its members and the server's managers can look after it. |
 | The server and channel you played in | To show results to that channel, run that server's leaderboard, and pay that server's currency if it has one. |
 | Rewards: Sparks and any server currency you earn, as a list of entries | To show your balances and apply the earning limits. |
@@ -140,7 +140,7 @@ We may also disclose data where the law requires it.
 |---|---|
 | Your profile, plays, rewards, purchases and badges | While Tilework operates, so your history, streaks, badges, items and leaderboard entries keep working. Badges are permanent and never reset by a season. Deleted on request (section 8). |
 | Encrypted Discord access token | Until it expires, and replaced each time you sign in. |
-| Replays | 14 days from the puzzle, then deleted automatically. |
+| Replays | A replay nobody keeps is deleted at the next daily reset (midnight UTC) after the puzzle. You can keep up to 10, and a kept replay stays until you let it go; a co-op replay stays while any member of the group keeps it. A recording left on a puzzle that was never finished is deleted after 14 days. |
 | Teams | While Tilework operates, so a team's past times keep their name. A disbanded team's name is no longer shown. Deleted on request, by a member or the server's managers. |
 | Server settings | While the server uses Tilework, or until its managers ask us to remove them. |
 | Weekly server standings | While Tilework operates, as the history of past weeks. Removed on a server manager's request. |
