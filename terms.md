@@ -6,7 +6,7 @@ permalink: /terms/
 # Terms of Service for Tilework
 
 **Effective date:** 17 November 2026
-**Last updated:** 17 December 2026
+**Last updated:** 24 December 2026
 
 These Terms of Service ("Terms") govern your use of Tilework ("the app"), a Discord
 Activity of daily puzzles made and operated by c³d ("we", "us"). By opening the app,
@@ -154,7 +154,9 @@ availability or data practices of those third parties.
 ## 11. Intellectual property
 
 Tilework's code, puzzles, design, name and branding belong to c³d or its licensors.
-Emoji images are Twemoji by Twitter and Discord, licensed under CC-BY 4.0. These Terms
+Emoji images are Twemoji by Twitter and Discord, licensed under CC-BY 4.0. The town art
+in Spot the Difference is Modern Exteriors by [LimeZu](https://limezu.itch.io/), used
+under its licence. These Terms
 do not give you any licence beyond using the app as intended within Discord. You may
 share your own results, cards and screenshots freely.
 
