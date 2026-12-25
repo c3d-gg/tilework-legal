@@ -54,7 +54,7 @@ it is kept, and how you can get a copy of it or have it deleted.
 | For a server that competes in Server vs server: its name and icon, read from Discord when a manager turns it on and refreshed when a manager opens Tilework | To show the server's real name to its own members on the server boards. Other servers only ever see its stand-in. |
 | Each finished week's server standings: for each competing server, its place, score, how many members solved a daily there, and the name it was shown under | To keep the history of past weeks, such as a server's result last week. Worked out from plays; no player names or IDs. |
 | The ID of the daily results message the app posts in a channel | To update that one message during the day instead of posting a new one. |
-| Badges: which badges you and the servers you play in have earned (such as Alpha tester), and when | To show them by your name on leaderboards, live play and result cards, and in a server's hub. They are worked out from your plays. |
+| Badges: which badges you and the servers you play in have earned (such as Alpha tester), and when, and which one you chose to show by your name | To show you your collection, and one badge by your name on leaderboards, live play, result cards and result posts; a server's show in its hub. They are worked out from your plays. |
 | Your Tilework preferences: games you pinned, whether you show your times on the Everyone leaderboard, and which announcements you have dismissed | To show the hub and leaderboards the way you set them. |
 | Feedback you send (from the Feedback button or `/feedback`): its type, your message, the game and server it came from, and the app version | To read it and fix or improve Tilework. A copy is posted to a private Discord channel that only the operator can see, so it is read quickly. |
 
@@ -92,7 +92,7 @@ Tilework is a social game, so some of what we store is shown to others:
   server where you played. The **Everyone** leaderboard, across all servers, only shows
   you if you turn it on (it starts off, and you can turn it off again at any time). On it,
   players in other servers see your time and hints under a made-up name worked out from
-  your user ID, without your avatar or ID; people in a server where you've played see your
+  your user ID, without your avatar or ID, and the badge you show (you can choose to show none); people in a server where you've played see your
   name, as they do on that server's board.
 - **People in the same voice channel** can see that you have a puzzle open and how far
   along you are, and once they have finished the same daily they can watch your board,
