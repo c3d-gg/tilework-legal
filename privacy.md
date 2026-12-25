@@ -43,7 +43,7 @@ it is kept, and how you can get a copy of it or have it deleted.
 | Discord user ID, username, display name and avatar | To know who is playing, and to show your name on leaderboards and results. Refreshed each time you open the app. |
 | Puzzle plays: which puzzle, your progress on the board, start and finish times, time taken, the score or level reached (in games ranked by score), hints used, mistakes and time penalties | To save your game, time it on our clock, check your answer, and rank daily puzzles. |
 | Co-op plays (games a group plays on one board): who was in the group and in what order, the shared board, its time, hints and penalties, and the team it played as | To let the group play together, pay each member, and rank groups on the co-op boards. |
-| Replays: each change you made to the board during a puzzle and when you made it (for a co-op board, which member made it), and where you used a hint; which replays you've chosen to keep, and when | To let you (and, for a co-op board, your group) watch a sped-up replay of the solve. |
+| Replays: each change you made to the board during a puzzle and when you made it (for a co-op board, which member made it), and where you used a hint; which replays you've chosen to keep, and when | To let you (and, for a co-op board, your group) watch a sped-up replay of the solve, and other players if you turn that on (section 4). |
 | Exported replays, when you ask for one: the moving picture itself (it shows your name, the puzzle, your solve and your time, and for a co-op board how many others played, without naming them), which puzzle it's of, when you made it, and whether it was a free one or bought with Sparks | To make the picture, let you view and share it, and count your free export each week. |
 | Teams: a team's name and server, who started it, who is on it and who added them, when people joined and left, and if it was disbanded, when and by whom | To show your team and its times in that server, and so its members and the server's managers can look after it. |
 | The server and channel you played in | To show results to that channel, run that server's leaderboard, and pay that server's currency if it has one. |
@@ -56,7 +56,7 @@ it is kept, and how you can get a copy of it or have it deleted.
 | The name of each server Tilework is opened in, read from Discord as someone opens it there | So the operator can see which servers use Tilework, how much, and help them. Only that one server's name, never the others you're in. It isn't shown to other servers. |
 | The ID of the daily results message the app posts in a channel | To update that one message during the day instead of posting a new one. |
 | Badges: which badges you and the servers you play in have earned (such as Alpha tester), and when, and which one you chose to show by your name | To show you your collection, and one badge by your name on leaderboards, live play, result cards and result posts; a server's show in its hub. They are worked out from your plays. |
-| Your Tilework preferences: games you pinned, whether you show your times on the Everyone leaderboard, and which announcements you have dismissed | To show the hub and leaderboards the way you set them. |
+| Your Tilework preferences: games you pinned, whether you show your times on the Everyone leaderboard, whether you let others watch your solves, and which announcements you have dismissed | To show the hub and leaderboards the way you set them. |
 | Feedback you send (from Send feedback or `/feedback`): its type, your message, the game and server it came from, and the app version | To read it and fix or improve Tilework. A copy is posted to a private Discord channel that only the operator can see, so it is read quickly. |
 
 When you sign in, Tilework asks Discord for four permissions: `identify` (who you
@@ -96,6 +96,10 @@ Tilework is a social game, so some of what we store is shown to others:
   players in other servers see your time and hints under a made-up name worked out from
   your user ID, without your avatar or ID, and the badge you show (you can choose to show none); people in a server where you've played see your
   name, as they do on that server's board.
+- **Replays of top solves**, only if you turn on "Let others watch my solves" (it starts off, and
+  you can turn it off again at any time). When you finish a daily in the top 3 of a leaderboard,
+  people who can see that leaderboard can watch the replay for one day, the day after, under the
+  name they see for you there. A co-op replay needs everyone in the group to have it on.
 - **People in the same voice channel** can see that you have a puzzle open and how far
   along you are, and once they have finished the same daily they can watch your board,
   shown in your board theme if you have one on.
@@ -149,7 +153,7 @@ We may also disclose data where the law requires it.
 |---|---|
 | Your profile, plays, rewards, purchases and badges | While Tilework operates, so your history, streaks, badges, items and leaderboard entries keep working. Badges are permanent and never reset by a season. Deleted on request (section 8). |
 | Encrypted Discord access token | Until it expires, and replaced each time you sign in. |
-| Replays | A replay nobody keeps is deleted at the next daily reset (midnight UTC) after the puzzle. You can keep up to 10, and a kept replay stays until you let it go; a co-op replay stays while any member of the group keeps it. A recording left on a puzzle that was never finished is deleted after 14 days. |
+| Replays | A replay nobody keeps is deleted at the next daily reset (midnight UTC) after the puzzle. You can keep up to 10, and a kept replay stays until you let it go; a co-op replay stays while any member of the group keeps it. If you let others watch your solves, a daily solve in a leaderboard's top 3 stays one more day; if you turn it off, nobody else can watch it from then on and that extra day ends within the hour. A recording left on a puzzle that was never finished is deleted after 14 days. |
 | Exported replays | The picture is deleted from our database 3 days after it's made. A short record that you made one (no picture) is kept with your plays, to count exports. Copies you share are held by Discord. |
 | Teams | While Tilework operates, so a team's past times keep their name. A disbanded team's name is no longer shown. Deleted on request, by a member or the server's managers. |
 | Server settings | While the server uses Tilework, or until its managers ask us to remove them. |
