@@ -53,17 +53,19 @@ it is kept, and how you can get a copy of it or have it deleted.
 | Server settings, set by a server's managers (games on or off, hint limit, results channel, manager role, the server's own currency and its rules, whether it competes in Server vs server), and who last changed them | To run Tilework the way each server chose. |
 | For a server that competes in Server vs server: its name and icon, read from Discord when a manager turns it on and refreshed when a manager opens Tilework | To show the server's real name to its own members on the server boards. Other servers only ever see its stand-in. |
 | Each finished week's server standings: for each competing server, its place, score, how many members solved a daily there, and the name it was shown under | To keep the history of past weeks, such as a server's result last week. Worked out from plays; no player names or IDs. |
+| The name of each server Tilework is opened in, read from Discord as someone opens it there | So the operator can see which servers use Tilework, how much, and help them. Only that one server's name, never the others you're in. It isn't shown to other servers. |
 | The ID of the daily results message the app posts in a channel | To update that one message during the day instead of posting a new one. |
 | Badges: which badges you and the servers you play in have earned (such as Alpha tester), and when, and which one you chose to show by your name | To show you your collection, and one badge by your name on leaderboards, live play, result cards and result posts; a server's show in its hub. They are worked out from your plays. |
 | Your Tilework preferences: games you pinned, whether you show your times on the Everyone leaderboard, and which announcements you have dismissed | To show the hub and leaderboards the way you set them. |
-| Feedback you send (from the Feedback button or `/feedback`): its type, your message, the game and server it came from, and the app version | To read it and fix or improve Tilework. A copy is posted to a private Discord channel that only the operator can see, so it is read quickly. |
+| Feedback you send (from Send feedback or `/feedback`): its type, your message, the game and server it came from, and the app version | To read it and fix or improve Tilework. A copy is posted to a private Discord channel that only the operator can see, so it is read quickly. |
 
 When you sign in, Tilework asks Discord for four permissions: `identify` (who you
 are), `guilds` (which servers you are in), `guilds.members.read` (your roles in a
 server) and `rpc.activities.write` (your activity status). `guilds` and
 `guilds.members.read` are only used to check whether you can manage Tilework's
-settings in a server, and, when a manager turns on Server vs server, to read that one
-server's name and icon. We do not store your server list or your roles.
+settings in a server, and to read the name of the server you opened Tilework in (and its
+icon, when a manager turns on Server vs server). We do not store your server list or your
+roles.
 `rpc.activities.write` lets Tilework set your Discord activity status while it is open,
 for example "Playing Tilework · Sudoku · Expert daily". It can only write that status,
 not read anyone's. If you decline it, Tilework works the same without the status.
@@ -151,6 +153,7 @@ We may also disclose data where the law requires it.
 | Exported replays | The picture is deleted from our database 3 days after it's made. A short record that you made one (no picture) is kept with your plays, to count exports. Copies you share are held by Discord. |
 | Teams | While Tilework operates, so a team's past times keep their name. A disbanded team's name is no longer shown. Deleted on request, by a member or the server's managers. |
 | Server settings | While the server uses Tilework, or until its managers ask us to remove them. |
+| Server names | While Tilework operates, and updated when a server is renamed. Removed on a server manager's request. |
 | Weekly server standings | While Tilework operates, as the history of past weeks. Removed on a server manager's request. |
 | Feedback | Up to 2 years, so we can follow problems and ideas over time. Deleted on request. |
 | Application logs | Short-lived; they rotate with the hosting provider. |
